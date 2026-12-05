@@ -4,6 +4,13 @@
   <title id="title">闲聊隐藏 — Hana 侧栏助手闲聊区隐藏</title>
   <desc id="desc">左侧是项目名称与说明，右侧是 Hana 侧栏示意：搜索框下方的助手闲聊块被虚线框收起，普通会话列表保留。</desc>
 
+  <defs>
+    <clipPath id="canvas-clip">
+      <rect width="1200" height="420" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#canvas-clip)">
   <rect width="1200" height="420" fill="#f5eee2"/>
   <circle cx="1128" cy="30" r="170" fill="#eadfcd" opacity=".55"/>
   <circle cx="34" cy="404" r="130" fill="#eee3d1" opacity=".6"/>
@@ -90,5 +97,6 @@
           font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">把语音输入改成按住说话</text>
     <text x="416" y="341" font-size="18" fill="#9aab9f" text-anchor="end"
           font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">09:41</text>
+  </g>
   </g>
 </svg>
