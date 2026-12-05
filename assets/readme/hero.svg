@@ -11,7 +11,7 @@
   </defs>
 
   <g clip-path="url(#canvas-clip)">
-  <rect width="1200" height="420" fill="#f5eee2"/>
+  <rect width="1200" height="420" rx="28" fill="#f5eee2"/>
   <circle cx="1128" cy="30" r="170" fill="#eadfcd" opacity=".55"/>
   <circle cx="34" cy="404" r="130" fill="#eee3d1" opacity=".6"/>
 
