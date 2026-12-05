@@ -1,0 +1,48 @@
+{
+  "manifestVersion": 2,
+  "id": "hana-casual-hide",
+  "name": "闲聊隐藏",
+  "version": "0.1.0",
+  "description": "把左侧搜索框下方的助手闲聊入口整块收起，普通会话不受影响。设置入口是卡片，详细设置放在右侧功能面板。",
+  "hidden": false,
+  "entry": "index.js",
+  "icon": "assets/icon.svg",
+  "minAppVersion": "1.6.20-beta",
+  "capabilities": [
+    "app/process.spawn"
+  ],
+  "contributes": {
+    "settings": {
+      "title": "闲聊隐藏",
+      "ui": {
+        "route": "/card.html"
+      }
+    },
+    "cards": [
+      {
+        "id": "settings",
+        "title": "闲聊隐藏",
+        "description": "控制助手闲聊区，并管理渲染层补丁。",
+        "route": "/card.html",
+        "face": {
+          "image": "assets/cover.svg"
+        },
+        "cardForm": "framed",
+        "titleMode": "auto",
+        "realization": "card",
+        "detached": {
+          "route": "/card.html"
+        },
+        "detachedDefaultSize": {
+          "width": 400,
+          "height": 720
+        },
+        "functionPanel": {
+          "id": "details",
+          "label": "详细设置",
+          "route": "/panel.html"
+        }
+      }
+    ]
+  }
+}

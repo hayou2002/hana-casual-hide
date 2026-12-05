@@ -1,0 +1,115 @@
+:root {
+  --casual-mark: var(--vi-accent);
+  --casual-soft: color-mix(in srgb, var(--vi-accent) 9%, transparent);
+}
+
+html[data-card-sizing="viewport"] {
+  height: 100%;
+}
+
+html[data-card-sizing="viewport"] body {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  background:
+    radial-gradient(circle at 86% -10%, color-mix(in srgb, var(--vi-accent) 11%, transparent), transparent 30%),
+    var(--vi-bg);
+}
+
+.mark svg {
+  width: 19px;
+  height: 19px;
+}
+
+.card-scroll {
+  scrollbar-gutter: stable;
+}
+
+.detail-note {
+  margin: 0;
+}
+
+.meta-line {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+  padding-top: 9px;
+}
+
+.meta-line .row-note {
+  flex: 1 1 150px;
+  min-width: 0;
+}
+
+.meta-line .button {
+  margin-left: auto;
+}
+
+.scope-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.scope-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: var(--vi-muted);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.scope-list strong {
+  color: var(--vi-text);
+  font-weight: 600;
+}
+
+.scope-dot {
+  width: 5px;
+  height: 5px;
+  flex: none;
+  margin-top: 7px;
+  border-radius: 50%;
+  background: var(--casual-mark);
+  box-shadow: 0 0 0 3px var(--casual-soft);
+}
+
+.panel-mode {
+  overflow: hidden;
+}
+
+.panel-mode .panel-card {
+  max-width: none;
+  height: 100%;
+  min-height: 0;
+  background: transparent;
+}
+
+.panel-mode .card-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-bottom: 22px;
+}
+
+.panel-mode .card-head {
+  padding-top: 13px;
+}
+
+.panel-mode .summary {
+  white-space: normal;
+}
+
+@media (max-width: 380px) {
+  .meta-line .button {
+    margin-left: 0;
+  }
+}
