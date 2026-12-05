@@ -23,7 +23,7 @@
 
 ## 安装
 
-1. 从 [Releases](https://github.com/hayou2002/hana-casual-hide/releases) 下载 `hana-casual-hide-0.1.0.zip`。
+1. 从 [Releases](https://github.com/hayou2002/hana-casual-hide/releases) 下载 `hana-casual-hide-0.1.1.zip`。
 2. 在 Hana 的「扩展」页选择本地安装，或把 zip 拖进扩展页，按提示批准 `app/process.spawn`。
 3. 首次安装后按一次 `Ctrl+R` 重载渲染层。
 4. 打开「卡片中心 → 闲聊隐藏」。
@@ -32,6 +32,7 @@
 
 ## 使用
 
+- 卡片就是唯一入口；Hana 设置里不再重复出现「闲聊隐藏」页。
 - 卡片里的总开关控制是否隐藏助手闲聊区。
 - 卡片右侧的「详细设置」打开 E 区面板，里面有生效范围、渲染层状态和恢复说明。
 - 关闭总开关会立即恢复闲聊区；「移除补丁」会从渲染层删除独立脚本，之后可以随时重新安装。

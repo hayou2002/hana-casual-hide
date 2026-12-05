@@ -11,7 +11,7 @@ test("manifest identity and routes are consistent", () => {
   assert.equal(manifest.manifestVersion, 2);
   assert.equal(manifest.id, "hana-casual-hide");
   assert.ok(fs.existsSync(path.join(root, manifest.icon)));
-  assert.equal(manifest.contributes.settings.ui.route, "/card.html");
+  assert.equal(manifest.contributes.settings, undefined);
   const card = manifest.contributes.cards[0];
   assert.equal(card.route, "/card.html");
   assert.equal(card.functionPanel.route, "/panel.html");

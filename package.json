@@ -1,6 +1,6 @@
 {
   "name": "hana-casual-hide",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
   "description": "Hana 助手闲聊区隐藏与渲染层管理",
