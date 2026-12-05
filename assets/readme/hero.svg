@@ -1,32 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="闲聊隐藏">
-  <defs>
-    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#f8f3e9"/>
-      <stop offset="1" stop-color="#eee5d5"/>
-    </linearGradient>
-    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#3f6a5c"/>
-      <stop offset="1" stop-color="#263e37"/>
-    </linearGradient>
-  </defs>
-  <rect width="640" height="360" fill="url(#paper)"/>
-  <circle cx="560" cy="42" r="130" fill="#e5dac6" opacity=".55"/>
-  <circle cx="44" cy="330" r="150" fill="#e9dfcd" opacity=".5"/>
-  <g transform="translate(54 62)">
-    <rect width="218" height="142" rx="24" fill="#ffffff" opacity=".62"/>
-    <rect x="16" y="16" width="218" height="142" rx="24" fill="#ffffff" opacity=".86"/>
-    <rect x="32" y="32" width="218" height="142" rx="24" fill="url(#ink)"/>
-    <path d="M68 80h96M68 104h68" fill="none" stroke="#f7f1e5" stroke-width="8" stroke-linecap="round"/>
-    <path d="m208 124 46 46" stroke="#d97863" stroke-width="12" stroke-linecap="round"/>
-    <path d="m254 124-46 46" stroke="#d97863" stroke-width="12" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="420" viewBox="0 0 1200 420"
+     role="img" aria-labelledby="title desc">
+  <title id="title">闲聊隐藏 — Hana 侧栏助手闲聊区隐藏</title>
+  <desc id="desc">左侧是项目名称与说明，右侧是 Hana 侧栏示意：搜索框下方的助手闲聊块被虚线框收起，普通会话列表保留。</desc>
+
+  <rect width="1200" height="420" rx="28" fill="#f5eee2"/>
+  <circle cx="1128" cy="30" r="170" fill="#eadfcd" opacity=".55"/>
+  <circle cx="34" cy="404" r="130" fill="#eee3d1" opacity=".6"/>
+
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">
+    <text x="64" y="86" font-size="18" letter-spacing="2.4"
+          font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
+          fill="#72877b">HANA APP  ·  SIDEBAR</text>
+
+    <text x="64" y="186" font-size="92" font-weight="700"
+          letter-spacing="-2" fill="#1f3a32">闲聊隐藏</text>
+
+    <text x="64" y="238" font-size="26" fill="#3f5a50">把搜索框下方的助手闲聊区整块收起，</text>
+    <text x="64" y="272" font-size="26" fill="#3f5a50">只留下真正要看的会话。</text>
+
+    <rect x="64" y="306" width="540" height="1" fill="#d9cbb7"/>
+
+    <text x="64" y="340" font-size="18"
+          font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
+          fill="#6f8579">manifest v2  ·  Hana 1.6.22-beta  ·  MIT</text>
+
+    <g transform="translate(64 366)">
+      <rect width="82" height="32" rx="16" fill="#2f5a4c"/>
+      <circle cx="66" cy="16" r="12" fill="#f7f1e5"/>
+      <text x="98" y="22" font-size="19" font-weight="600" fill="#2f5a4c">已收起</text>
+      <text x="196" y="22" font-size="18" fill="#72877b">普通会话不受影响</text>
+    </g>
   </g>
-  <g fill="#263e37" font-family="'PingFang SC','Microsoft YaHei',sans-serif">
-    <text x="342" y="168" font-size="48" font-weight="700" letter-spacing="1">闲聊隐藏</text>
-    <text x="344" y="211" font-size="18" opacity=".72">让侧栏只留下真正要看的会话</text>
-  </g>
-  <g transform="translate(344 246)" fill="none" stroke="#3f6a5c" stroke-width="2">
-    <rect width="210" height="34" rx="17"/>
-    <path d="M18 17h132" stroke-width="5" stroke-linecap="round" opacity=".55"/>
-    <circle cx="184" cy="17" r="6" fill="#d97863" stroke="none"/>
+
+  <g transform="translate(680 32)">
+    <rect x="8" y="10" width="456" height="356" rx="26" fill="#e7dcc9" opacity=".55"/>
+    <rect width="456" height="356" rx="26" fill="#fffdf8" stroke="#e3d7c4" stroke-width="1.5"/>
+
+    <circle cx="36" cy="34" r="15" fill="#dbe6dd" stroke="#b8cbbd" stroke-width="1.5"/>
+    <text x="62" y="41" font-size="21" font-weight="700" fill="#223c34"
+          font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">HanaAgent</text>
+    <circle cx="408" cy="31" r="2.5" fill="#9aab9f"/>
+    <circle cx="418" cy="31" r="2.5" fill="#9aab9f"/>
+    <circle cx="428" cy="31" r="2.5" fill="#9aab9f"/>
+
+    <rect x="22" y="62" width="412" height="42" rx="12" fill="#f4ede1" stroke="#e6dac7"/>
+    <circle cx="44" cy="83" r="7" fill="none" stroke="#8fa196" stroke-width="2"/>
+    <path d="M49 88l6 6" fill="none" stroke="#8fa196" stroke-width="2" stroke-linecap="round"/>
+    <text x="64" y="89" font-size="18" fill="#8b9d92"
+          font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">搜索聊天记录</text>
+
+    <g opacity=".62">
+      <rect x="22" y="118" width="412" height="102" rx="14" fill="#f7eee1"
+            stroke="#d97863" stroke-width="1.6" stroke-dasharray="6 5"/>
+
+      <circle cx="52" cy="148" r="17" fill="#cfded2" stroke="#a9c0b1" stroke-width="1.5"/>
+      <text x="80" y="145" font-size="20" font-weight="700" fill="#2a443b"
+            font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">阿念</text>
+      <text x="80" y="170" font-size="18" fill="#6b8074"
+            font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">刚才的语音连通测试…</text>
+
+      <circle cx="52" cy="198" r="12" fill="#2f5a4c"/>
+      <circle cx="78" cy="198" r="12" fill="#d97863"/>
+      <circle cx="104" cy="198" r="12" fill="#dbe4d8" stroke="#b8cbbd"/>
+      <text x="126" y="204" font-size="18" fill="#6b8074"
+            font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">极客 · 其他助手</text>
+
+      <rect x="322" y="128" width="84" height="28" rx="14" fill="#d97863"/>
+      <text x="364" y="147" font-size="18" font-weight="700" fill="#fff8ee"
+            text-anchor="middle"
+            font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">已收起</text>
+    </g>
+
+    <path d="M22 226h412" fill="none" stroke="#d97863" stroke-width="2"
+          stroke-dasharray="4 6" opacity=".9"/>
+    <text x="22" y="274" font-size="18" font-weight="600" fill="#7d9085"
+          font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">今天</text>
+
+    <rect x="22" y="288" width="412" height="28" rx="8" fill="#f7f2e8"/>
+    <circle cx="38" cy="302" r="4" fill="#8fb0a0"/>
+    <text x="52" y="307" font-size="18" fill="#40574d"
+          font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">整理一下 Hana 卡片中心</text>
+    <text x="416" y="307" font-size="18" fill="#9aab9f" text-anchor="end"
+          font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">10:24</text>
+
+    <rect x="22" y="322" width="412" height="28" rx="8" fill="#fbf7ef"/>
+    <circle cx="38" cy="336" r="4" fill="#c7a97f"/>
+    <text x="52" y="341" font-size="18" fill="#40574d"
+          font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif">把语音输入改成按住说话</text>
+    <text x="416" y="341" font-size="18" fill="#9aab9f" text-anchor="end"
+          font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">09:41</text>
   </g>
 </svg>
